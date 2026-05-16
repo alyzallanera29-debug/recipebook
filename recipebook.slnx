@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="recipebook/recipebook.vcxproj" Id="b407e6f6-9784-4e69-b85e-34a72a5fac64" />
+</Solution>
